@@ -77,6 +77,18 @@ CHEATSHEET = {
             ("ssh -T git@github.com", "Test GitHub SSH connection"),
         ]
     },
+    "init": {
+        "title": "Create & Push a New Repo to GitHub",
+        "commands": [
+            ("cd your-project-folder", "Go into your project folder"),
+            ("git init", "Initialize git in the folder"),
+            ("git add .", "Stage all files"),
+            ("git commit -m \"first commit\"", "Make your first commit"),
+            ("git branch -M main", "Rename branch to main"),
+            ("git remote add origin git@github.com:username/repo-name.git", "Connect to your GitHub repo"),
+            ("git push -u origin main", "Push code to GitHub for the first time"),
+        ]
+    },
     "commit": {
         "title": "Commits",
         "commands": [
